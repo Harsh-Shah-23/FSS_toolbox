@@ -1,0 +1,21 @@
+=== Optimised | Double square ring | FR-4 | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=10.862 dOut=10.060 wOut=0.602 dIn=7.030 wIn=0.402
+ branch 1: L=3.528 nH  C=0.3241 pF  f0(static)=4.706 GHz  f0(disp.)=4.719 GHz
+ branch 2: L=3.028 nH  C=0.0674 pF  f0(static)=11.140 GHz  f0(disp.)=10.737 GHz
+ ring coupling: Cm=0.409 pF  km=0.463  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.8] GHz | depth [-27.6 -44.3] dB | fractional BW [19.8 51.2] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (+0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -27.63 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.35 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      19.84 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.800 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: stopband level            -44.39 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -0.05 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      51.22 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TE 0 deg] pass window between bands         -2.51 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] transparency at 1.50 GHz          -2.40 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 13 / 13 PASS -> ALL SPECS MET

@@ -1,0 +1,10 @@
+Item,Property,Value,Unit,Note
+substrate,name,FR-4,,
+substrate,er,4.3,,value at fRef (model dispersion: constant)
+substrate,tand,0.025,,value at fRef
+substrate,fRef,1e+09,Hz,reference frequency of er/tand
+substrate,thickness,1.6,mm,
+conductor,name,Copper,,
+conductor,conductivity,5.8e+07,S/m,
+conductor,thickness,35,um,
+conductor,roughness_rms,0,um,used by the Hammerstad loss correction in the analytical model

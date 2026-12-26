@@ -1,0 +1,21 @@
+Name,Value,Unit,Description
+topology,doubleSquareRing,,Double square ring
+p,11.7046,mm,design variable
+dOut,10.5833,mm,design variable
+wOut,0.598013,mm,design variable
+dIn,7.15634,mm,design variable
+wIn,0.389083,mm,design variable
+t_sub,0.762,mm,substrate thickness
+metal_thickness,35,um,conductor thickness (zero-thickness sheet in the script)
+gOut,1.12131,mm,derived
+gIn,4.54825,mm,derived
+sRing,1.11546,mm,derived
+openIn,6.37817,mm,derived
+metal_fill,0.2512,,metal area / cell area
+
+DRAWING PRIMITIVES (cell centred at origin; centre x,y / size x,y or radius, mm)
+name,type,operation,cx,cy,sx,sy,r
+Outer_outer,rect,add,0,0,10.583,10.583,0
+Outer_inner,rect,subtract,0,0,9.3873,9.3873,0
+Inner_outer,rect,add,0,0,7.1563,7.1563,0
+Inner_inner,rect,subtract,0,0,6.3782,6.3782,0

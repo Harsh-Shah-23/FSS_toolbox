@@ -1,0 +1,105 @@
+##### doubleRing_FR4 | doubleSquareRing | 20-Dec-2026 11:01:32 #####
+All predictions: analytical equivalent circuit (category 1). No HFSS data used.
+Initial geometry: analytical model (fminsearch on [p, ring spacing]). Coupled-model fit residual J=4.33e-08 (nulls placed on targets when J ~ 0).
+
+=== Initial design | Double square ring | FR-4 | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=10.801 dOut=10.001 wOut=0.600 dIn=6.961 wIn=0.400
+ branch 1: L=3.502 nH  C=0.3217 pF  f0(static)=4.742 GHz  f0(disp.)=4.708 GHz
+ branch 2: L=2.998 nH  C=0.0660 pF  f0(static)=11.312 GHz  f0(disp.)=10.741 GHz
+ ring coupling: Cm=0.403 pF  km=0.462  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.8] GHz | depth [-27.7 -44.3] dB | fractional BW [19.9 51.1] %
+ [TM 30 deg] resonances [3.5 5.8] GHz | depth [-26.6 -43.1] dB | fractional BW [16.8 46.1] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -27.74 dB                      (req: S21 <= -25 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.35 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      19.94 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.800 GHz (+0.01 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: stopband level            -44.40 dB                      (req: S21 <= -25 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -0.05 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      51.11 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TE 0 deg] band separation                   2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TE 0 deg] pass window between bands         -2.49 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] transparency at 1.50 GHz          -2.38 dB                       (req: S21 >= -3 dB)
+  [PASS] [TM 30 deg] band 1: resonance error          3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TM 30 deg] band 1: stopband level           -26.57 dB                      (req: S21 <= -25 dB)
+  [PASS] [TM 30 deg] band 1: reflection               -0.40 dB                       (req: S11 >= -1 dB)
+  [FAIL] [TM 30 deg] band 1: fractional bandwidth     16.82 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TM 30 deg] band 2: resonance error          5.800 GHz (+0.01 %)            (req: |err| <= 2.0 %)
+  [PASS] [TM 30 deg] band 2: stopband level           -43.23 dB                      (req: S21 <= -25 dB)
+  [PASS] [TM 30 deg] band 2: reflection               -0.06 dB                       (req: S11 >= -1 dB)
+  [PASS] [TM 30 deg] band 2: fractional bandwidth     46.08 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TM 30 deg] band separation                  2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TM 30 deg] pass window between bands        -2.17 dB                       (req: S21 >= -3 dB)
+  [PASS] [TM 30 deg] transparency at 1.50 GHz         -1.88 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 23 / 24 PASS -> NOT ALL SPECS MET
+
+Parametric study ...
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+  p     sensitivity d ln f/d ln x: [0.761 1.32]
+  dOut  sensitivity d ln f/d ln x: [-1.46 -1.24]
+  wOut  sensitivity d ln f/d ln x: [0.178 -0.0194]
+  dIn   sensitivity d ln f/d ln x: [-0.34 -1.28]
+  wIn   sensitivity d ln f/d ln x: [0.0173 0.212]
+  t     sensitivity d ln f/d ln x: [-9.96e-05 -1.99e-05]
+  er    sensitivity d ln f/d ln x: [-0.12 -0.679]
+  tand  sensitivity d ln f/d ln x: [9.45e-07 1.07e-07]
+
+Optimisation (PSO + GA) ...
+Initial J=0.05329 | PSO J=9.406e-07 (24/24 PASS, 18.9s) | GA J=0.03985 (23/24 PASS, 20.1s) | best: PSO
+
+=== Optimised (PSO) | Double square ring | FR-4 | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=10.930 dOut=10.177 wOut=0.652 dIn=6.910 wIn=0.400
+ branch 1: L=3.421 nH  C=0.3383 pF  f0(static)=4.679 GHz  f0(disp.)=4.645 GHz
+ branch 2: L=2.992 nH  C=0.0624 pF  f0(static)=11.645 GHz  f0(disp.)=11.011 GHz
+ ring coupling: Cm=0.399 pF  km=0.454  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.8] GHz | depth [-29 -44.3] dB | fractional BW [21.5 51.1] %
+ [TM 30 deg] resonances [3.5 5.8] GHz | depth [-27.8 -43.2] dB | fractional BW [18.2 46.1] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -28.97 dB                      (req: S21 <= -25 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.30 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      21.50 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.800 GHz (+0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: stopband level            -44.43 dB                      (req: S21 <= -25 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -0.05 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      51.09 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TE 0 deg] band separation                   2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TE 0 deg] pass window between bands         -2.35 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] transparency at 1.50 GHz          -2.50 dB                       (req: S21 >= -3 dB)
+  [PASS] [TM 30 deg] band 1: resonance error          3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TM 30 deg] band 1: stopband level           -27.80 dB                      (req: S21 <= -25 dB)
+  [PASS] [TM 30 deg] band 1: reflection               -0.35 dB                       (req: S11 >= -1 dB)
+  [PASS] [TM 30 deg] band 1: fractional bandwidth     18.21 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TM 30 deg] band 2: resonance error          5.800 GHz (+0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TM 30 deg] band 2: stopband level           -43.26 dB                      (req: S21 <= -25 dB)
+  [PASS] [TM 30 deg] band 2: reflection               -0.06 dB                       (req: S11 >= -1 dB)
+  [PASS] [TM 30 deg] band 2: fractional bandwidth     46.08 % (S21 <= -10 dB)        (req: >= 18.0 %)
+  [PASS] [TM 30 deg] band separation                  2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TM 30 deg] pass window between bands        -2.06 dB                       (req: S21 >= -3 dB)
+  [PASS] [TM 30 deg] transparency at 1.50 GHz         -1.98 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 24 / 24 PASS -> ALL SPECS MET
+
+PSO vs GA over 5 seeds (random starts):
+  alg   J mean +/- std   J best    specs passed (mean/24)  runs ALL-PASS   time[s]   evals
+  PSO      0.124 +/- 0.156    8.85e-05     23.2              1/5              4.8   620
+  GA        1.15 +/- 1.5         0.011     21.4              0/5              5.1   624
+
+Pareto sweep (7 lambda values): 6 non-dominated points
+  lambda=0.00  f_acc=7.68e-06  mean fractional BW=33.49 %  [non-dominated] specs not all met
+  lambda=0.17  f_acc= 0.00032  mean fractional BW=33.64 %  [non-dominated] specs not all met
+  lambda=0.33  f_acc=7.68e-06  mean fractional BW=33.49 %  [non-dominated] specs not all met
+  lambda=0.50  f_acc= 0.00299  mean fractional BW=36.60 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.67  f_acc=   0.013  mean fractional BW=33.98 %  specs not all met
+  lambda=0.83  f_acc=   0.204  mean fractional BW=42.88 %  [non-dominated] specs not all met
+  lambda=1.00  f_acc=4.02e+04  mean fractional BW=129.36 %  [non-dominated] specs not all met
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+
+TE/TM and incidence analysis (optimised design) ...
+
+Figures: /home/claude/P/docs/figures/doubleRing_FR4
+Results: /home/claude/P/results/doubleRing_FR4

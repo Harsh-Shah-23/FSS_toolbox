@@ -1,0 +1,12 @@
+=== Optimised | Single square loop | Rogers RO4003C | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=18.656 d=17.956 w=0.949
+ branch 1: L=6.600 nH  C=0.6274 pF  f0(static)=2.473 GHz  f0(disp.)=2.460 GHz
+ [TE 0 deg] resonances 2.45 GHz | depth -46.1 dB | fractional BW 59.8 %
+  [PASS] [TE 0 deg] band 1: resonance error           2.450 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -46.19 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.04 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      59.83 % (S21 <= -10 dB)        (req: >= 10.0 %)
+  [PASS] [TE 0 deg] transparency at 1.00 GHz          -2.64 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 7 / 7 PASS -> ALL SPECS MET

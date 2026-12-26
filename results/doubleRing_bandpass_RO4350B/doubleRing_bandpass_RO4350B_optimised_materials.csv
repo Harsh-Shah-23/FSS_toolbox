@@ -1,0 +1,10 @@
+Item,Property,Value,Unit,Note
+substrate,name,Rogers RO4350B,,
+substrate,er,3.48,,value at fRef (model dispersion: constant)
+substrate,tand,0.0037,,value at fRef
+substrate,fRef,1e+10,Hz,reference frequency of er/tand
+substrate,thickness,0.762,mm,
+conductor,name,Copper,,
+conductor,conductivity,5.8e+07,S/m,
+conductor,thickness,35,um,
+conductor,roughness_rms,0,um,used by the Hammerstad loss correction in the analytical model

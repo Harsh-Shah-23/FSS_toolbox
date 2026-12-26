@@ -1,0 +1,61 @@
+##### singleLoop_RO4003C | singleSquareLoop | 20-Dec-2026 11:03:49 #####
+All predictions: analytical equivalent circuit (category 1). No HFSS data used.
+Initial geometry: analytical model (fzero on period). Resonance from the circuit; verify in HFSS.
+
+=== Initial design | Single square loop | Rogers RO4003C | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=17.702 d=16.902 w=0.600
+ branch 1: L=7.578 nH  C=0.5521 pF  f0(static)=2.461 GHz  f0(disp.)=2.450 GHz
+ [TE 0 deg] resonances 2.436 GHz | depth -42.5 dB | fractional BW 52.4 %
+  [PASS] [TE 0 deg] band 1: resonance error           2.436 GHz (-0.58 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -39.59 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.06 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      52.41 % (S21 <= -10 dB)        (req: >= 10.0 %)
+  [PASS] [TE 0 deg] transparency at 1.00 GHz          -2.19 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 7 / 7 PASS -> ALL SPECS MET
+
+Parametric study ...
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+  p     sensitivity d ln f/d ln x: 4
+  d     sensitivity d ln f/d ln x: -4.92
+  w     sensitivity d ln f/d ln x: 0.23
+  t     sensitivity d ln f/d ln x: -2.92e-06
+  er    sensitivity d ln f/d ln x: -0.381
+  tand  sensitivity d ln f/d ln x: 5.21e-10
+
+Optimisation (PSO + GA) ...
+Initial J=0.08287 | PSO J=6.896e-07 (7/7 PASS, 11.1s) | GA J=6.341e-09 (7/7 PASS, 13.7s) | best: GA
+
+=== Optimised (GA) | Single square loop | Rogers RO4003C | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=18.656 d=17.956 w=0.949
+ branch 1: L=6.600 nH  C=0.6274 pF  f0(static)=2.473 GHz  f0(disp.)=2.460 GHz
+ [TE 0 deg] resonances 2.45 GHz | depth -46.1 dB | fractional BW 59.8 %
+  [PASS] [TE 0 deg] band 1: resonance error           2.450 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -46.19 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.04 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      59.83 % (S21 <= -10 dB)        (req: >= 10.0 %)
+  [PASS] [TE 0 deg] transparency at 1.00 GHz          -2.64 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 7 / 7 PASS -> ALL SPECS MET
+
+PSO vs GA over 5 seeds (random starts):
+  alg   J mean +/- std   J best    specs passed (mean/7)  runs ALL-PASS   time[s]   evals
+  PSO    0.00231 +/- 0.00513  2.74e-08      6.8              4/5              1.6   620
+  GA     0.00276 +/- 0.00616  8.94e-09      6.8              4/5              1.7   624
+
+Pareto sweep (7 lambda values): 7 non-dominated points
+  lambda=0.00  f_acc=2.69e-06  mean fractional BW=48.96 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.17  f_acc=   0.135  mean fractional BW=80.63 %  [non-dominated] specs not all met
+  lambda=0.33  f_acc=   0.583  mean fractional BW=97.96 %  [non-dominated] specs not all met
+  lambda=0.50  f_acc=   0.638  mean fractional BW=98.08 %  [non-dominated] specs not all met
+  lambda=0.67  f_acc=   0.864  mean fractional BW=104.29 %  [non-dominated] specs not all met
+  lambda=0.83  f_acc=    1.33  mean fractional BW=105.49 %  [non-dominated] specs not all met
+  lambda=1.00  f_acc=     135  mean fractional BW=132.83 %  [non-dominated] specs not all met
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+
+TE/TM and incidence analysis (optimised design) ...
+
+Figures: /home/claude/P/docs/figures/singleLoop_RO4003C
+Results: /home/claude/P/results/singleLoop_RO4003C

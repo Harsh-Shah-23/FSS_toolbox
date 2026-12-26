@@ -1,0 +1,9 @@
+# MATLAB / Octave editor and session files
+*.asv
+*.autosave
+*.m~
+octave-workspace
+*.mex*
+slprj/
+# NOTE: PNG figures in docs/figures/ are intentionally NOT ignored (the README uses them)
+# Large binary results can be regenerated; results/*/results.mat is kept small on purpose

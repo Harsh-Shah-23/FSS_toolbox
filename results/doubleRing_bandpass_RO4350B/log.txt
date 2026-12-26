@@ -1,0 +1,90 @@
+##### doubleRing_bandpass_RO4350B | doubleSquareRing | 20-Dec-2026 11:04:49 #####
+All predictions: analytical equivalent circuit (category 1). No HFSS data used.
+Initial geometry: analytical model (fminsearch on [p, ring spacing]). Coupled-model fit residual J=6.78e-08 (nulls placed on targets when J ~ 0).
+
+=== Initial design | Double square ring | Rogers RO4350B | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=11.168 dOut=10.368 wOut=0.600 dIn=7.003 wIn=0.400
+ branch 1: L=3.699 nH  C=0.2863 pF  f0(static)=4.891 GHz  f0(disp.)=4.851 GHz
+ branch 2: L=3.063 nH  C=0.0524 pF  f0(static)=12.562 GHz  f0(disp.)=11.742 GHz
+ ring coupling: Cm=0.328 pF  km=0.442  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.501 5.799] GHz | depth [-0.217 -0.0717] dB | fractional BW [57 61.1] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.501 GHz (+0.02 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: insertion loss            -0.22 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -21.77 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      57.00 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.799 GHz (-0.01 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: insertion loss            -0.07 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -32.10 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      61.09 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.299 GHz                      (req: >= 1.380 GHz)
+  [PASS] [TE 0 deg] rejection between bands           -14.75 dB                      (req: S21 <= -6 dB)
+  [FAIL] [TE 0 deg] rejection at 1.50 GHz             -5.00 dB                       (req: S21 <= -6 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 12 / 13 PASS -> NOT ALL SPECS MET
+
+Parametric study ...
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+  p     sensitivity d ln f/d ln x: [1.09 1.03]
+  dOut  sensitivity d ln f/d ln x: [-1.78 -0.926]
+  wOut  sensitivity d ln f/d ln x: [0.194 -0.0567]
+  dIn   sensitivity d ln f/d ln x: [-0.338 -1.2]
+  wIn   sensitivity d ln f/d ln x: [0.0188 0.186]
+  t     sensitivity d ln f/d ln x: [-0.022 -0.072]
+  er    sensitivity d ln f/d ln x: [-0.166 -0.735]
+  tand  sensitivity d ln f/d ln x: [-4.83e-05 -0.000225]
+
+Optimisation (PSO + GA) ...
+Initial J=0.01017 | PSO J=0.001558 (12/13 PASS, 22.1s) | GA J=0.006204 (12/13 PASS, 26.9s) | best: PSO
+
+=== Optimised (PSO) | Double square ring | Rogers RO4350B | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=11.705 dOut=10.583 wOut=0.598 dIn=7.156 wIn=0.389
+ branch 1: L=3.881 nH  C=0.2536 pF  f0(static)=5.073 GHz  f0(disp.)=5.022 GHz
+ branch 2: L=3.236 nH  C=0.0503 pF  f0(static)=12.476 GHz  f0(disp.)=11.607 GHz
+ ring coupling: Cm=0.332 pF  km=0.440  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.797] GHz | depth [-0.29 -0.0658] dB | fractional BW [49.3 63.2] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: insertion loss            -0.29 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -19.64 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      49.35 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.797 GHz (-0.06 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: insertion loss            -0.07 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -33.19 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      63.18 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.297 GHz                      (req: >= 1.380 GHz)
+  [PASS] [TE 0 deg] rejection between bands           -14.60 dB                      (req: S21 <= -6 dB)
+  [FAIL] [TE 0 deg] rejection at 1.50 GHz             -5.72 dB                       (req: S21 <= -6 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 12 / 13 PASS -> NOT ALL SPECS MET
+
+PSO vs GA over 5 seeds (random starts):
+  alg   J mean +/- std   J best    specs passed (mean/13)  runs ALL-PASS   time[s]   evals
+  PSO     0.0148 +/- 0.00882   0.00236     12.4              2/5              3.0   620
+  GA      0.0551 +/- 0.0448     0.0115     12.0              0/5              2.9   624
+
+Pareto sweep (7 lambda values): 6 non-dominated points
+  lambda=0.00  f_acc=  0.0102  mean fractional BW=59.04 %  [non-dominated] specs not all met
+  lambda=0.17  f_acc=  0.0102  mean fractional BW=59.04 %  [non-dominated] specs not all met
+  lambda=0.33  f_acc=  0.0227  mean fractional BW=59.41 %  [non-dominated] specs not all met
+  lambda=0.50  f_acc=  0.0304  mean fractional BW=61.57 %  [non-dominated] specs not all met
+  lambda=0.67  f_acc=    0.28  mean fractional BW=62.98 %  specs not all met
+  lambda=0.83  f_acc=   0.156  mean fractional BW=69.25 %  [non-dominated] specs not all met
+  lambda=1.00  f_acc=     904  mean fractional BW=148.89 %  [non-dominated] specs not all met
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+warning: legend: ignoring extra labels
+warning: called from
+    __gnuplot_legend__ at line 490 column 13
+    legend at line 201 column 7
+    fss_plotPareto at line 12 column 43
+    fss_runWorkflow at line 51 column 63
+    main at line 23 column 18
+    /tmp/rr_doubleRing_bandpass_RO4350B.m at line 1 column 71
+
+
+TE/TM and incidence analysis (optimised design) ...
+
+Figures: /home/claude/P/docs/figures/doubleRing_bandpass_RO4350B
+Results: /home/claude/P/results/doubleRing_bandpass_RO4350B

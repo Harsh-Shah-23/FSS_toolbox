@@ -1,0 +1,20 @@
+Name,Value,Unit,Description
+topology,jerusalemCross,,Jerusalem cross
+p,11.4653,mm,design variable
+L,10.6653,mm,design variable
+w,0.6,mm,design variable
+cl,2.66633,mm,design variable
+t_sub,0.787,mm,substrate thickness
+metal_thickness,35,um,conductor thickness (zero-thickness sheet in the script)
+gap,0.8,mm,derived
+openIn,10.6653,mm,derived
+metal_fill,0.1433,,metal area / cell area
+
+DRAWING PRIMITIVES (cell centred at origin; centre x,y / size x,y or radius, mm)
+name,type,operation,cx,cy,sx,sy,r
+Bar_x,rect,add,0,0,10.665,0.6,0
+Bar_y,rect,add,0,0,0.6,10.665,0
+Cap_xp,rect,add,5.0327,0,0.6,2.6663,0
+Cap_xm,rect,add,-5.0327,0,0.6,2.6663,0
+Cap_yp,rect,add,0,5.0327,2.6663,0.6,0
+Cap_ym,rect,add,0,-5.0327,2.6663,0.6,0

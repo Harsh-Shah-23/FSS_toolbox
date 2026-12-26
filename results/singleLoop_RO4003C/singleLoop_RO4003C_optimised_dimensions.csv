@@ -1,0 +1,15 @@
+Name,Value,Unit,Description
+topology,singleSquareLoop,,Single square loop
+p,18.6563,mm,design variable
+d,17.9556,mm,design variable
+w,0.949148,mm,design variable
+t_sub,0.813,mm,substrate thickness
+metal_thickness,35,um,conductor thickness (zero-thickness sheet in the script)
+gap,0.700754,mm,derived
+openIn,16.0573,mm,derived
+metal_fill,0.1855,,metal area / cell area
+
+DRAWING PRIMITIVES (cell centred at origin; centre x,y / size x,y or radius, mm)
+name,type,operation,cx,cy,sx,sy,r
+Loop_outer,rect,add,0,0,17.956,17.956,0
+Loop_inner,rect,subtract,0,0,16.057,16.057,0

@@ -1,0 +1,6 @@
+##### jerusalemCross_geometryOnly | jerusalemCross | 20-Dec-2026 11:08:24 #####
+All predictions: analytical equivalent circuit (category 1). No HFSS data used.
+NOTICE: UNSUPPORTED topology: UNSUPPORTED: no verified closed-form L/C set implemented. Geometry and HFSS export only.
+NOTICE: Low-frequency check point lies outside [fmin, f1]; it is used for the transparency/rejection spec.
+Initial geometry: rule of thumb. Heuristic starting point; HFSS tuning required.
+UNSUPPORTED topology: no EM prediction. Fabrication/geometry feasibility: all satisfied

@@ -1,0 +1,21 @@
+=== Optimised | Double square ring | Rogers RO4350B | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=11.705 dOut=10.583 wOut=0.598 dIn=7.156 wIn=0.389
+ branch 1: L=3.881 nH  C=0.2536 pF  f0(static)=5.073 GHz  f0(disp.)=5.022 GHz
+ branch 2: L=3.236 nH  C=0.0503 pF  f0(static)=12.476 GHz  f0(disp.)=11.607 GHz
+ ring coupling: Cm=0.332 pF  km=0.440  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.797] GHz | depth [-0.29 -0.0658] dB | fractional BW [49.3 63.2] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: insertion loss            -0.29 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -19.64 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      49.35 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.797 GHz (-0.06 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: insertion loss            -0.07 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -33.19 dB                      (req: S11 <= -6 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      63.18 % (S21 >= -3 dB)         (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.297 GHz                      (req: >= 1.380 GHz)
+  [PASS] [TE 0 deg] rejection between bands           -14.60 dB                      (req: S21 <= -6 dB)
+  [FAIL] [TE 0 deg] rejection at 1.50 GHz             -5.72 dB                       (req: S21 <= -6 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 12 / 13 PASS -> NOT ALL SPECS MET

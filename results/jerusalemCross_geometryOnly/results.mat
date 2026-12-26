@@ -1,0 +1,633 @@
+# Created by Octave 8.4.0, Sun Dec 20 11:08:25 2026 UTC <root@vm>
+# name: out
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: cfg
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 11
+# name: topology
+# type: sq_string
+# elements: 1
+# length: 14
+jerusalemCross
+
+
+# name: substrate
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 11
+# name: name
+# type: sq_string
+# elements: 1
+# length: 21
+Rogers RT/duroid 5880
+
+
+# name: er
+# type: scalar
+2.2000000000000002
+
+
+# name: tand
+# type: scalar
+0.00089999999999999998
+
+
+# name: t
+# type: scalar
+0.78700000000000003
+
+
+# name: fRef
+# type: scalar
+10000000000
+
+
+# name: note
+# type: sq_string
+# elements: 1
+# length: 49
+PTFE/glass microfibre; thicknesses 0.254-3.18 mm.
+
+
+# name: dispersion
+# type: sq_string
+# elements: 1
+# length: 8
+constant
+
+
+# name: dispFLow
+# type: scalar
+1000
+
+
+# name: dispFHigh
+# type: scalar
+1000000000000
+
+
+# name: epsEffMode
+# type: sq_string
+# elements: 1
+# length: 9
+halfspace
+
+
+# name: epsEffManual
+# type: scalar
+1
+
+
+
+
+# name: conductor
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: name
+# type: sq_string
+# elements: 1
+# length: 6
+Copper
+
+
+# name: sigma
+# type: scalar
+58000000
+
+
+# name: thickness_um
+# type: scalar
+35
+
+
+# name: roughness_um
+# type: scalar
+0
+
+
+# name: note
+# type: sq_string
+# elements: 1
+# length: 60
+Annealed bulk 5.8e7 S/m; ED foil is rougher (RMS ~0.5-2 um).
+
+
+
+
+# name: spec
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 19
+# name: type
+# type: sq_string
+# elements: 1
+# length: 8
+bandstop
+
+
+# name: f1
+# type: scalar
+10000000000
+
+
+# name: f2
+# type: scalar
+5800000000
+
+
+# name: fRange
+# type: matrix
+# rows: 1
+# columns: 2
+ 6000000000 14000000000
+
+
+# name: tolFrac
+# type: scalar
+0.02
+
+
+# name: stopDB
+# type: scalar
+-20
+
+
+# name: passDB
+# type: scalar
+-3
+
+
+# name: edgeDB
+# type: scalar
+-10
+
+
+# name: edgeDBpass
+# type: scalar
+-3
+
+
+# name: bwMinFrac
+# type: scalar
+0.029999999999999999
+
+
+# name: reflMinDB
+# type: scalar
+-1
+
+
+# name: reflMaxDB
+# type: scalar
+-10
+
+
+# name: interPeakDB
+# type: scalar
+-3
+
+
+# name: interRejectDB
+# type: scalar
+-10
+
+
+# name: fLowPass
+# type: scalar
+1500000000
+
+
+# name: lowPassDB
+# type: scalar
+-3
+
+
+# name: outRejectDB
+# type: scalar
+-10
+
+
+# name: sepFrac
+# type: scalar
+0.80000000000000004
+
+
+# name: conditions
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: theta
+# type: scalar
+0
+
+
+# name: pol
+# type: sq_string
+# elements: 1
+# length: 2
+TE
+
+
+
+
+
+
+# name: model
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 1
+# name: coupling
+# type: bool
+1
+
+
+
+
+# name: calib
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: kLo
+# type: scalar
+1
+
+
+# name: kCo
+# type: scalar
+1
+
+
+# name: kLi
+# type: scalar
+1
+
+
+# name: kCi
+# type: scalar
+1
+
+
+# name: kCm
+# type: scalar
+1
+
+
+# name: kM
+# type: scalar
+1
+
+
+
+
+# name: lim
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: wMin
+# type: scalar
+0.20000000000000001
+
+
+# name: gMin
+# type: scalar
+0.20000000000000001
+
+
+# name: sMin
+# type: scalar
+0.20000000000000001
+
+
+# name: openMin
+# type: scalar
+0.5
+
+
+# name: pMin
+# type: scalar
+6
+
+
+# name: pMax
+# type: scalar
+24
+
+
+# name: wMax
+# type: scalar
+3
+
+
+# name: gMax
+# type: scalar
+3
+
+
+# name: sMax
+# type: scalar
+3
+
+
+# name: tMin
+# type: scalar
+0.050000000000000003
+
+
+# name: tMax
+# type: scalar
+3.2000000000000002
+
+
+# name: fillMax
+# type: scalar
+0.75
+
+
+
+
+# name: init
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: g
+# type: scalar
+0.80000000000000004
+
+
+# name: w
+# type: scalar
+0.59999999999999998
+
+
+# name: s
+# type: scalar
+0.80000000000000004
+
+
+# name: wIn
+# type: scalar
+0.40000000000000002
+
+
+
+
+# name: opt
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 7
+# name: optThickness
+# type: bool
+0
+
+
+# name: nGrid
+# type: scalar
+351
+
+
+# name: weights
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: resonance
+# type: scalar
+1
+
+
+# name: bandwidth
+# type: scalar
+1
+
+
+# name: level
+# type: scalar
+1
+
+
+# name: insertionLoss
+# type: scalar
+0.5
+
+
+# name: fabrication
+# type: scalar
+1
+
+
+# name: geometry
+# type: scalar
+1
+
+
+
+
+# name: pso
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: nPop
+# type: scalar
+40
+
+
+# name: nIter
+# type: scalar
+100
+
+
+# name: w0
+# type: scalar
+0.90000000000000002
+
+
+# name: w1
+# type: scalar
+0.40000000000000002
+
+
+# name: c1
+# type: scalar
+1.6000000000000001
+
+
+# name: c2
+# type: scalar
+1.6000000000000001
+
+
+# name: seed
+# type: scalar
+1
+
+
+# name: verbose
+# type: bool
+1
+
+
+
+
+# name: ga
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 9
+# name: nPop
+# type: scalar
+60
+
+
+# name: nGen
+# type: scalar
+80
+
+
+# name: nElite
+# type: scalar
+2
+
+
+# name: pc
+# type: scalar
+0.90000000000000002
+
+
+# name: etaC
+# type: scalar
+15
+
+
+# name: etaM
+# type: scalar
+20
+
+
+# name: tourn
+# type: scalar
+3
+
+
+# name: seed
+# type: scalar
+2
+
+
+# name: verbose
+# type: bool
+1
+
+
+
+
+# name: nSeeds
+# type: scalar
+5
+
+
+# name: nPareto
+# type: scalar
+7
+
+
+
+
+# name: design
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: p
+# type: scalar
+11.46530366697913
+
+
+# name: L
+# type: scalar
+10.665303666979129
+
+
+# name: w
+# type: scalar
+0.59999999999999998
+
+
+# name: cl
+# type: scalar
+2.6663259167447824
+
+
+
+
+# name: outputDir
+# type: sq_string
+# elements: 1
+# length: 35
+results/jerusalemCross_geometryOnly
+
+
+
+
+# name: name
+# type: sq_string
+# elements: 1
+# length: 27
+jerusalemCross_geometryOnly
+
+
+# name: files
+# type: cell
+# rows: 1
+# columns: 4
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 101
+/home/claude/P/results/jerusalemCross_geometryOnly/jerusalemCross_geometryOnly_initial_dimensions.csv
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 100
+/home/claude/P/results/jerusalemCross_geometryOnly/jerusalemCross_geometryOnly_initial_materials.csv
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 100
+/home/claude/P/results/jerusalemCross_geometryOnly/jerusalemCross_geometryOnly_initial_hfss_build.py
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 108
+/home/claude/P/results/jerusalemCross_geometryOnly/jerusalemCross_geometryOnly_initial_construction_guide.md
+
+
+
+
+
+
+

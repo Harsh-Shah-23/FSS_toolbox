@@ -1,0 +1,81 @@
+##### doubleRing_widebandFR4 | doubleSquareRing | 20-Dec-2026 11:06:41 #####
+All predictions: analytical equivalent circuit (category 1). No HFSS data used.
+Initial geometry: analytical model (fminsearch on [p, ring spacing]). Coupled-model fit residual J=2.05e-08 (nulls placed on targets when J ~ 0).
+
+=== Initial design | Double square ring | FR-4 | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=10.853 dOut=10.053 wOut=0.600 dIn=7.023 wIn=0.400
+ branch 1: L=3.530 nH  C=0.3241 pF  f0(static)=4.705 GHz  f0(disp.)=4.719 GHz
+ branch 2: L=3.031 nH  C=0.0673 pF  f0(static)=11.141 GHz  f0(disp.)=10.740 GHz
+ ring coupling: Cm=0.408 pF  km=0.463  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.501 5.8] GHz | depth [-27.6 -44.3] dB | fractional BW [19.9 51.2] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.501 GHz (+0.02 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -27.62 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.35 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      19.85 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.800 GHz (+0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: stopband level            -44.36 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -0.05 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      51.18 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TE 0 deg] pass window between bands         -2.50 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] transparency at 1.50 GHz          -2.40 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 13 / 13 PASS -> ALL SPECS MET
+
+Parametric study ...
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+  p     sensitivity d ln f/d ln x: [0.766 1.34]
+  dOut  sensitivity d ln f/d ln x: [-1.47 -1.25]
+  wOut  sensitivity d ln f/d ln x: [0.178 -0.0191]
+  dIn   sensitivity d ln f/d ln x: [-0.344 -1.29]
+  wIn   sensitivity d ln f/d ln x: [0.0175 0.213]
+  t     sensitivity d ln f/d ln x: [-0.0001 -1.91e-05]
+  er    sensitivity d ln f/d ln x: [-0.121 -0.679]
+  tand  sensitivity d ln f/d ln x: [0.00898 0.0125]
+
+Optimisation (PSO + GA) ...
+Initial J=5.914e-05 | PSO J=6.548e-07 (13/13 PASS, 19.0s) | GA J=1.435e-06 (13/13 PASS, 24.0s) | best: PSO
+
+=== Optimised (PSO) | Double square ring | FR-4 | Copper [analytical LC model - not HFSS] ===
+ dimensions (mm): p=10.862 dOut=10.060 wOut=0.602 dIn=7.030 wIn=0.402
+ branch 1: L=3.528 nH  C=0.3241 pF  f0(static)=4.706 GHz  f0(disp.)=4.719 GHz
+ branch 2: L=3.028 nH  C=0.0674 pF  f0(static)=11.140 GHz  f0(disp.)=10.737 GHz
+ ring coupling: Cm=0.409 pF  km=0.463  (calib kCm=1.00 kM=1.00)
+ [TE 0 deg] resonances [3.5 5.8] GHz | depth [-27.6 -44.3] dB | fractional BW [19.8 51.2] %
+ WARNING: ring-to-ring coupling is an engineering approximation: calibrate with HFSS.
+  [PASS] [TE 0 deg] band 1: resonance error           3.500 GHz (+0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 1: stopband level            -27.63 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 1: reflection                -0.35 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 1: fractional bandwidth      19.84 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band 2: resonance error           5.800 GHz (-0.00 %)            (req: |err| <= 2.0 %)
+  [PASS] [TE 0 deg] band 2: stopband level            -44.39 dB                      (req: S21 <= -20 dB)
+  [PASS] [TE 0 deg] band 2: reflection                -0.05 dB                       (req: S11 >= -1 dB)
+  [PASS] [TE 0 deg] band 2: fractional bandwidth      51.22 % (S21 <= -10 dB)        (req: >= 3.0 %)
+  [PASS] [TE 0 deg] band separation                   2.300 GHz                      (req: >= 1.840 GHz)
+  [PASS] [TE 0 deg] pass window between bands         -2.51 dB                       (req: S21 >= -3 dB)
+  [PASS] [TE 0 deg] transparency at 1.50 GHz          -2.40 dB                       (req: S21 >= -3 dB)
+  [PASS] fabrication constraints                      all satisfied                  (req: all satisfied)
+  [PASS] geometric constraints                        all satisfied                  (req: all satisfied)
+ SPECIFICATION SUMMARY: 13 / 13 PASS -> ALL SPECS MET
+
+PSO vs GA over 5 seeds (random starts):
+  alg   J mean +/- std   J best    specs passed (mean/13)  runs ALL-PASS   time[s]   evals
+  PSO     0.0464 +/- 0.0727     0.0106     12.2              1/5              2.9   620
+  GA       0.689 +/- 0.89        0.023     11.6              0/5              3.1   624
+
+Pareto sweep (7 lambda values): 7 non-dominated points
+  lambda=0.00  f_acc=5.91e-05  mean fractional BW=35.52 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.17  f_acc=0.000104  mean fractional BW=35.66 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.33  f_acc=5.91e-05  mean fractional BW=35.52 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.50  f_acc=  0.0115  mean fractional BW=35.86 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.67  f_acc=  0.0831  mean fractional BW=36.99 %  [non-dominated] ALL-SPECS-PASS
+  lambda=0.83  f_acc=    1.34  mean fractional BW=55.89 %  [non-dominated] specs not all met
+  lambda=1.00  f_acc=     126  mean fractional BW=133.01 %  [non-dominated] specs not all met
+warning: legend: 'best' not yet implemented for location specifier, using 'northeast' instead
+
+TE/TM and incidence analysis (optimised design) ...
+
+Figures: /home/claude/P/docs/figures/doubleRing_widebandFR4
+Results: /home/claude/P/results/doubleRing_widebandFR4
